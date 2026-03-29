@@ -1,0 +1,2 @@
+# Hotel-Management-Application-Built-with-Lightning-Web-Components
+Developed a Hotel Management/Finder application using Lightning Web Components with Guest Entry, Hotel Listing, and Payment components to manage guest details, display hotel records, and handle payment information, providing a structured, user-friendly Lightning interface for efficient hotel operations and improved system usability.
